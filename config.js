@@ -310,11 +310,11 @@ window.applyProjectConfig = function () {
   const callTel = "tel:+" + String(window.CALL_NO).replace(/^\+/, "");
   const callShort = String(window.CALL_NO).replace(/^\+?91/, "");
   const callBtns = document.querySelectorAll(
-    "#mobileStickyCall, #mobile-call, .call-link, .phone-btn, #popupMenu li:last-child a, a[href^='tel:']"
+    "#mobileStickyCall, #mobile-call, .call-link, .phone-btn, a[href^='tel:']"
   );
   callBtns.forEach((btn) => {
     btn.href = callTel;
-    if (btn.classList.contains("phone-btn") || btn.closest("#popupMenu")) {
+    if (btn.classList.contains("phone-btn")) {
       const svg = btn.querySelector("svg");
       btn.innerHTML = (svg ? svg.outerHTML : "") + " " + callShort;
     }
