@@ -20,9 +20,9 @@ window.PROJECT_NAME = "L&T Aravista New Launch";
 window.PROJECT_SHORT_NAME = window.PROJECT_NAME;
 window.DEVELOPER_NAME = "L&T Realty";
 window.CITY_ID = "1";
-window.CITY_DISPLAY = "Pune"; 
-window.CITY_SLUG = "pune";
-window.PROJECT_LOCATION = "Sector 86, Gurugram";
+window.CITY_DISPLAY = "Gurgaon"; 
+window.CITY_SLUG = "gurgaon";
+window.PROJECT_LOCATION = "Sector 86, Gurgaon";
 window.PROJECT_PRICE = "₹ 4.5 Cr*";
 window.PROJECT_CONFIG = "3 & 4 BHK Apartments";
 window.PROJECT_STATUS = "New Launch";
@@ -54,7 +54,7 @@ window.UNIT_4_PRICE = "Price on Request";
 window.MAP_EMBED_URL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3509.9900662335986!2d76.9356267!3d28.389368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d3d001359182d%3A0x2f0c14132502c6a8!2sL%26T%20Realty%20Aravista%2C%20Gurugram!5e0!3m2!1sen!2sin!4v1796626465460!5m2!1sen!2sin";
 window.MAP_LABEL = window.PROJECT_LOCATION;
 
-window.SHEET_NAME = "Pune";
+window.SHEET_NAME = "Gurgaon";
 window.SECRET_KEY = "6c7f9ad8b2a1e0f4d5a8c0b9f6e2a4d190";
 
 window.SHEET_WEBHOOK = "https://script.google.com/macros/s/AKfycbw2MGrCI0lVGZZD049RrqM52ubNIHHZLzuk7mIg9KMVacJREV9sw05jnPMvT5OeNtWt/exec";
